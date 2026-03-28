@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JADSKIE Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <div class="logo-container" onclick="scrollToSection('home')">
+    <img src="jade image.jpeg.png" alt="Logo" class="logo-img">
+    <h2 class="logo-text">JADSKIE</h2>
+  </div>
+
+  <ul>
+    <li onclick="scrollToSection('home')">Home</li>
+    <li onclick="scrollToSection('about')">About Me</li>
+    <li onclick="scrollToSection('skills')">Skills</li>
+    <li onclick="scrollToSection('projects')">Projects</li>
+    <li onclick="scrollToSection('contact')">Contact</li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section hero">
+  <div class="hero-text">
+    <h1>Welcome to My Portfolio</h1>
+    <h2>I'm <span>JADE MAR Z. PINEDA</span></h2>
+    <p>Web Developer | Designer</p>
+  </div>
+
+  <div class="hero-img">
+    <img src="jade11.jpg" alt="My Picture">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about-box">
+    <p class="about-text">
+      I am a passionate web developer who enjoys building modern, responsive, and interactive websites. I love transforming ideas into clean and functional digital experiences. I am constantly exploring new technologies and frameworks to improve my skills and stay updated with industry trends. I pay close attention to detail, ensuring that every design is visually appealing and user-friendly across all devices. I enjoy solving problems through code and turning complex challenges into simple, efficient solutions. Collaboration also motivates me, as working with others allows me to learn, grow, and create better results. My goal is to continuously develop innovative projects that make a meaningful impact and provide real value to users.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2 class="section-title">Programming Skills</h2>
+  <div class="skills-box">
+    <div class="skill">HTML - Structure & Semantics</div>
+    <div class="skill">CSS - Styling & Responsive Design</div>
+    <div class="skill">JavaScript - Logic & Interaction</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2 class="section-title">Projects</h2>
+  <div class="projects-box">
+    <div class="project">Personal Portfolio Website</div>
+    <div class="project">Modern Login UI Design</div>
+    <div class="project">Responsive Landing Page</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2 class="section-title">Contact Me</h2>
+
+  <div class="contact-container">
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h3>Get In Touch</h3>
+
+      <p><strong>Gmail:</strong> jadskie@gmail.com</p>
+      <p><strong>Contact Number:</strong> +63 912 345 6789</p>
+      <p><strong>Address:</strong> Manila, Philippines</p>
+
+      <div class="social-links">
+        <a href="https://web.facebook.com/?_rdc=1&_rdr#" target="_blank" class="social-item">
+             <img src="facebook-logo.png" alt="Facebook" width="25" height="25">
+             <span>Facebook</span>            
+        </a>
+      </div>
+    </div>
+
+   <!-- Contact Form -->
+<div class="contact-box">
+  <h3>Send Me a Message</h3>
+
+  <form class="animated-form">
+  <input type="text" placeholder="Your Name" required>
+  <input type="email" placeholder="Your Email" required>
+  <textarea placeholder="Your Message" rows="5" required></textarea>
+  <button type="submit">Send Message</button>
+</form>
+
+  <!-- Social Contact Buttons -->
+  <div class="extra-social">
+    <h4>Or Reach Me On</h4>   
+    <div class="social-buttons">
+      <a href="https://m.me/yourusername" target="_blank">Messenger</a>
+      <a href="https://instagram.com/yourusername" target="_blank">Instagram</a>
+      <a href="https://t.me/yourusername" target="_blank">Telegram</a>
+      <a href="https://x.com/yourusername" target="_blank">X</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<footer> 
+  <p>JADSKIE Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

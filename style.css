@@ -1,0 +1,309 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #121212;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #1a1a1a;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.logo-img {
+  width: 40px;
+  transition: 0.5s;
+}
+
+.logo-container:hover .logo-img {
+  transform: scale(1.1);
+}
+
+.logo-text {
+  color: #d35400; 
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav ul li {
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+nav ul li:hover {
+  color: #ff8c42; /* light orange */
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 120px 8%;
+  text-align: center;
+  min-height: 100vh;
+
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 1.2s ease-in-out;
+}
+
+.section.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #ff8c42;
+}
+
+/* ===== HERO ===== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero span {
+  color: #ff8c42;
+}
+
+.hero-img img {
+  width: 300px;
+  border-radius: 20px;
+  transition: 0.5s;
+}
+
+.hero-img img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== ABOUT SECTION BOX ===== */
+
+.about-box {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  background: #1e1e1e;
+  position: relative;
+  overflow: hidden;
+  transition: 0.5s ease-in-out;
+
+  animation: aboutZoom 8s ease-in-out infinite;
+}
+
+/* Shiny Border (Fixed Version) */
+.about-box::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  right: -3px;
+  bottom: -3px;
+  border-radius: 23px;
+  background: linear-gradient(45deg, #ff8c42, #d35400, #ff8c42);
+  background-size: 300% 300%;
+  animation: borderShine 6s linear infinite;
+  z-index: -1;
+}
+
+/* Inner Layer to Keep Background Clean */
+.about-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #1e1e1e;
+  border-radius: 20px;
+  z-index: -1;
+}
+
+/* About Text Style */
+.about-text {
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: center;
+  color: #ddd;
+}
+
+/* Hover Effect */
+.about-box:hover {
+  transform: scale(1.05);
+}
+
+/* Slow Zoom */
+@keyframes aboutZoom {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+/* Border Animation */
+@keyframes borderShine {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+/* ===== SKILLS ===== */
+.skills-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.skill {
+  background: #1e1e1e;
+  padding: 20px 25px;
+  border-radius: 12px;
+  color: white;
+  transition: 0.4s;
+}
+
+.skill:hover {
+  background: #ff8c42;
+  transform: scale(1.1);
+}
+
+/* ===== PROJECTS ===== */
+.projects-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project {
+  background: #1e1e1e;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.4s;
+}
+
+.project:hover {
+  background: #d35400;
+  transform: scale(1.1);
+}
+
+/* ===== CONTACT SECTION ===== */
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+}
+
+.contact-info h3 {
+  margin-bottom: 15px;
+  color: #ff8c42;
+}
+
+.social-links {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.social-links a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #ff8c42;
+  transform: translateX(5px);
+}
+
+/* Contact Form */
+.contact-box {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ===== FORM ZOOM ANIMATION ===== */
+
+.nanimated-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 1.5s ease-in-out;
+}
+
+/* When visible */
+.animated-form.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Input hover zoom */
+.animated-form input,
+.animated-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  transition: 0.4s ease;
+}
+
+.animated-form input:hover,
+.animated-form textarea:hover {
+  transform: scale(1.05);
+}
+
+/* Button animation */
+.animated-form button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #ff8c42;
+  color: white;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.animated-form button:hover {
+  transform: scale(1.1);
+  background: #d35400;
+}
